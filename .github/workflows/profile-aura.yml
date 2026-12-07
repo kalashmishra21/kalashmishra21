@@ -26,12 +26,26 @@ jobs:
         with:
           node-version: 22
 
+      - name: Check out the Profile Aura generator
+        uses: actions/checkout@v4
+        with:
+          repository: kalashmishra21/profile-aura
+          ref: main
+          path: .profile-aura-src
+
+      - name: Install and build the generator
+        run: |
+          npm ci --prefix .profile-aura-src
+          npm run build --prefix .profile-aura-src
+
       - name: Generate Profile Aura
-        run: npx --yes profile-aura@5.0.1 build
+        run: node .profile-aura-src/dist/cli/index.js build
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          WORKFLOW_TOKEN: ${{ secrets.WORKFLOW_TOKEN }}
-          GH_TOKEN: ${{ secrets.GH_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GH_TOKEN || github.token }}
+
+      - name: Verify generated cards and README
+        run: |
+          python3 -c "import pathlib, xml.etree.ElementTree as ET; cards = ['hero', 'overview', 'metrics', 'techstack']; [ET.parse(pathlib.Path('.github/assets/generated') / (card + '.svg')) for card in cards]; readme = pathlib.Path('README.md').read_text(); assert all((card + '.svg') in readme for card in cards)"
 
       - name: Generate Snake Animation
         uses: Platane/snk/svg-only@v3
@@ -43,13 +57,13 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Wrap Snake Game in Profile Aura Theme
-        run: npx --yes profile-aura@5.0.1 wrap-snake .github/assets/generated/snake.svg
+        run: node .profile-aura-src/dist/cli/index.js wrap-snake .github/assets/generated/snake.svg
 
       - name: Commit & Push Changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add .
+          git add README.md .github/assets/generated/*.svg
           git diff --quiet && git diff --staged --quiet || (git commit -m "chore: auto-update profile aura and snake" && git push)
 
 
