@@ -1,16 +1,16 @@
 {
     "github":  {
                    "username":  "kalashmishra21",
-                   "includePrivate":  true
+                   "includePrivate":  false
                },
     "profile":  {
                     "name":  "",
                     "username":  "",
                     "roles":  [
-                                  "Open Source Developer",
-                                  "Full Stack Engineer"
+                                  "Software Engineer Student",
+                                  "Open Source Developer"
                               ],
-                    "bio":  "Full Stack Engineer passionate about building scalable web applications with React, Node.js, and Python. Open source contributor and lifelong learner.",
+                    "bio":  "I build useful web tools, explore AI/ML, and contribute to open source.",
                     "company":  "",
                     "location":  "India",
                     "website":  "",
@@ -18,9 +18,7 @@
                     "socials":  {
                                     "email":  "mailto:kalashji21@gmail.com",
                                     "linkedin":  "https://www.linkedin.com/in/kalashmishra21/",
-                                    "pinterest":  "https://pinterest.com/",
-                                    "leetcode":  "https://leetcode.com/u/KALASH_MISHRA/",
-                                    "twitter":  "https://twitter.com/"
+                                    "leetcode":  "https://leetcode.com/u/KALASH_MISHRA/"
                                 }
                 },
     "theme":  "void-dark",
