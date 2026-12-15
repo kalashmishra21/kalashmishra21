@@ -87,6 +87,9 @@
     },
     "overview": {
       "enabled": true
+    },
+    "organizations": {
+      "enabled": true
     }
   },
   "output": {
