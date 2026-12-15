@@ -10,18 +10,22 @@
 
 ---
 
-### Open source contributions
+### Open source, in action
 
-| Organization | Public PRs | Contributions |
-| --- | ---: | --- |
-| [grame-cncm](https://github.com/grame-cncm) | 12 | [View all PRs](https://github.com/search?q=is%3Apr%20author%3Akalashmishra21%20org%3Agrame-cncm&type=pullrequests) · [faust #1459](https://github.com/grame-cncm/faust/pull/1459) |
-| [privateerproj](https://github.com/privateerproj) | 11 | [View all PRs](https://github.com/search?q=is%3Apr%20author%3Akalashmishra21%20org%3Aprivateerproj&type=pullrequests) · [pvtr #603](https://github.com/privateerproj/pvtr/pull/603) |
-| [mllam](https://github.com/mllam) | 6 | [View all PRs](https://github.com/search?q=is%3Apr%20author%3Akalashmishra21%20org%3Amllam&type=pullrequests) · [neural-lam #934](https://github.com/mllam/neural-lam/pull/934) |
-| [gemaraproj](https://github.com/gemaraproj) | 2 | [View all PRs](https://github.com/search?q=is%3Apr%20author%3Akalashmishra21%20org%3Agemaraproj&type=pullrequests) · [go-gemara #187](https://github.com/gemaraproj/go-gemara/pull/187) |
-| [seebom-labs](https://github.com/seebom-labs) | 1 | [View all PRs](https://github.com/search?q=is%3Apr%20author%3Akalashmishra21%20org%3Aseebom-labs&type=pullrequests) · [BOMHort #909](https://github.com/seebom-labs/BOMHort/pull/909) |
-| [mindersec](https://github.com/mindersec) | 1 | [View all PRs](https://github.com/search?q=is%3Apr%20author%3Akalashmishra21%20org%3Amindersec&type=pullrequests) · [minder #7521](https://github.com/mindersec/minder/pull/7521) |
-| [guacsec](https://github.com/guacsec) | 1 | [View all PRs](https://github.com/search?q=is%3Apr%20author%3Akalashmishra21%20org%3Aguacsec&type=pullrequests) · [guac #3369](https://github.com/guacsec/guac/pull/3369) |
-| [ossf](https://github.com/ossf) | 1 | [View all PRs](https://github.com/search?q=is%3Apr%20author%3Akalashmishra21%20org%3Aossf&type=pullrequests) · [scorecard #5559](https://github.com/ossf/scorecard/pull/5559) |
+Public pull requests authored by [@kalashmishra21](https://github.com/kalashmishra21). Select a card to browse the PRs in that organization.
+
+<div align="center">
+<a href="https://github.com/search?q=is%3Apr%20author%3Akalashmishra21%20org%3Agrame-cncm&amp;type=pullrequests"><img src=".github/assets/generated/organization-grame-cncm.svg" width="48%" alt="grame-cncm: 12 public PRs; view authored PRs" /></a>
+<a href="https://github.com/search?q=is%3Apr%20author%3Akalashmishra21%20org%3Aprivateerproj&amp;type=pullrequests"><img src=".github/assets/generated/organization-privateerproj.svg" width="48%" alt="privateerproj: 11 public PRs; view authored PRs" /></a><br />
+<a href="https://github.com/search?q=is%3Apr%20author%3Akalashmishra21%20org%3Amllam&amp;type=pullrequests"><img src=".github/assets/generated/organization-mllam.svg" width="48%" alt="mllam: 6 public PRs; view authored PRs" /></a>
+<a href="https://github.com/search?q=is%3Apr%20author%3Akalashmishra21%20org%3Agemaraproj&amp;type=pullrequests"><img src=".github/assets/generated/organization-gemaraproj.svg" width="48%" alt="gemaraproj: 2 public PRs; view authored PRs" /></a><br />
+<a href="https://github.com/search?q=is%3Apr%20author%3Akalashmishra21%20org%3Aseebom-labs&amp;type=pullrequests"><img src=".github/assets/generated/organization-seebom-labs.svg" width="48%" alt="seebom-labs: 1 public PRs; view authored PRs" /></a>
+<a href="https://github.com/search?q=is%3Apr%20author%3Akalashmishra21%20org%3Amindersec&amp;type=pullrequests"><img src=".github/assets/generated/organization-mindersec.svg" width="48%" alt="mindersec: 1 public PRs; view authored PRs" /></a><br />
+<a href="https://github.com/search?q=is%3Apr%20author%3Akalashmishra21%20org%3Aguacsec&amp;type=pullrequests"><img src=".github/assets/generated/organization-guacsec.svg" width="48%" alt="guacsec: 1 public PRs; view authored PRs" /></a>
+<a href="https://github.com/search?q=is%3Apr%20author%3Akalashmishra21%20org%3Aossf&amp;type=pullrequests"><img src=".github/assets/generated/organization-ossf.svg" width="48%" alt="ossf: 1 public PRs; view authored PRs" /></a><br />
+</div>
+
+Recent PRs: [grame-cncm #1459](https://github.com/grame-cncm/faust/pull/1459) · [privateerproj #603](https://github.com/privateerproj/pvtr/pull/603) · [mllam #934](https://github.com/mllam/neural-lam/pull/934) · [gemaraproj #187](https://github.com/gemaraproj/go-gemara/pull/187) · [seebom-labs #909](https://github.com/seebom-labs/BOMHort/pull/909) · [mindersec #7521](https://github.com/mindersec/minder/pull/7521) · [guacsec #3369](https://github.com/guacsec/guac/pull/3369) · [ossf #5559](https://github.com/ossf/scorecard/pull/5559)
 
 ---
 

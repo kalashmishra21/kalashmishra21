@@ -11,6 +11,7 @@ on:
     paths:
       - profile-aura.config.json
       - readme.source.md
+      - .github/workflows/profile-aura.yml
 
 jobs:
   generate:
@@ -46,6 +47,7 @@ jobs:
       - name: Verify generated cards and README
         run: |
           python3 -c "import pathlib, xml.etree.ElementTree as ET; cards = ['hero', 'overview', 'metrics', 'techstack']; [ET.parse(pathlib.Path('.github/assets/generated') / (card + '.svg')) for card in cards]; readme = pathlib.Path('README.md').read_text(); assert all((card + '.svg') in readme for card in cards)"
+          python3 -c "import pathlib, re, xml.etree.ElementTree as ET; readme = pathlib.Path('README.md').read_text(); cards = set(re.findall(r'organization-[a-z0-9-]+\\.svg', readme)); [ET.parse(pathlib.Path('.github/assets/generated') / card) for card in cards]"
 
       - name: Generate Snake Animation
         uses: Platane/snk/svg-only@v3
