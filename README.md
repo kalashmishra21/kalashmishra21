@@ -16,7 +16,7 @@ Public pull requests authored by [@kalashmishra21](https://github.com/kalashmish
 
 <div align="center">
 <a href="https://github.com/search?q=is%3Apr%20author%3Akalashmishra21%20org%3Aprivateerproj&amp;type=pullrequests"><img src=".github/assets/generated/organization-privateerproj.svg" width="48%" alt="privateerproj: 15 public PRs; view authored PRs" /></a>
-<a href="https://github.com/search?q=is%3Apr%20author%3Akalashmishra21%20org%3Agrame-cncm&amp;type=pullrequests"><img src=".github/assets/generated/organization-grame-cncm.svg" width="48%" alt="grame-cncm: 12 public PRs; view authored PRs" /></a><br />
+<a href="https://github.com/search?q=is%3Apr%20author%3Akalashmishra21%20org%3Agrame-cncm&amp;type=pullrequests"><img src=".github/assets/generated/organization-grame-cncm.svg" width="48%" alt="grame-cncm: 13 public PRs; view authored PRs" /></a><br />
 <a href="https://github.com/search?q=is%3Apr%20author%3Akalashmishra21%20org%3Amllam&amp;type=pullrequests"><img src=".github/assets/generated/organization-mllam.svg" width="48%" alt="mllam: 6 public PRs; view authored PRs" /></a>
 <a href="https://github.com/search?q=is%3Apr%20author%3Akalashmishra21%20org%3Agemaraproj&amp;type=pullrequests"><img src=".github/assets/generated/organization-gemaraproj.svg" width="48%" alt="gemaraproj: 2 public PRs; view authored PRs" /></a><br />
 <a href="https://github.com/search?q=is%3Apr%20author%3Akalashmishra21%20org%3Aossf&amp;type=pullrequests"><img src=".github/assets/generated/organization-ossf.svg" width="48%" alt="ossf: 1 public PRs; view authored PRs" /></a>
@@ -25,7 +25,7 @@ Public pull requests authored by [@kalashmishra21](https://github.com/kalashmish
 <a href="https://github.com/search?q=is%3Apr%20author%3Akalashmishra21%20org%3Aguacsec&amp;type=pullrequests"><img src=".github/assets/generated/organization-guacsec.svg" width="48%" alt="guacsec: 1 public PRs; view authored PRs" /></a><br />
 </div>
 
-Recent PRs: [privateerproj #679](https://github.com/privateerproj/privateer-sdk/pull/679) · [grame-cncm #1459](https://github.com/grame-cncm/faust/pull/1459) · [mllam #934](https://github.com/mllam/neural-lam/pull/934) · [gemaraproj #187](https://github.com/gemaraproj/go-gemara/pull/187) · [ossf #5559](https://github.com/ossf/scorecard/pull/5559) · [seebom-labs #909](https://github.com/seebom-labs/BOMHort/pull/909) · [mindersec #7521](https://github.com/mindersec/minder/pull/7521) · [guacsec #3369](https://github.com/guacsec/guac/pull/3369)
+Recent PRs: [privateerproj #676](https://github.com/privateerproj/privateer-sdk/pull/676) · [grame-cncm #1472](https://github.com/grame-cncm/faust/pull/1472) · [mllam #934](https://github.com/mllam/neural-lam/pull/934) · [gemaraproj #187](https://github.com/gemaraproj/go-gemara/pull/187) · [ossf #5559](https://github.com/ossf/scorecard/pull/5559) · [seebom-labs #909](https://github.com/seebom-labs/BOMHort/pull/909) · [mindersec #7521](https://github.com/mindersec/minder/pull/7521) · [guacsec #3369](https://github.com/guacsec/guac/pull/3369)
 
 ---
 
